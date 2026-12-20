@@ -1,6 +1,6 @@
 from openai import OpenAI
 import streamlit as st
-API_KEY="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"
+API_KEY=st.secrets["api_key"]
 MODEL={
     "openai/gpt-oss-20b"}
 client=OpenAI(
